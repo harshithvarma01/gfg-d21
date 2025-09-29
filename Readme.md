@@ -1,0 +1,2 @@
+The GFG-21 focuses on the n8n ai automation workflow so i cant show them with an ease way so im showing the image of how the blogs will work for the automation.
+And send those data directly into my mail without fail.
